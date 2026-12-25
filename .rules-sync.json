@@ -18,7 +18,8 @@
       "DOMAIN-SUFFIX,steamchina.com",
       "DOMAIN-SUFFIX,asus.com",
       "DOMAIN-SUFFIX,asus.com.cn",
-      "DOMAIN-SUFFIX,asusrouter.com"
+      "DOMAIN-SUFFIX,asusrouter.com",
+      "DOMAIN-SUFFIX,apple.com.cn"
     ],
     "Proxy": [
       "DOMAIN-SUFFIX,5bx6h.net",
